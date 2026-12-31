@@ -18,12 +18,12 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
-const classicMemory = { url: "/media/classic-memory.jpg" };
-const handsTogether = { url: "/media/hands-together.jpeg" };
-const pianoSong = { url: "/media/our-forever-piano.mp3" };
-const quietMoment = { url: "/media/quiet-moment.jpg" };
-const starlitSelfie = { url: "/media/starlit-selfie.jpeg" };
-const sunshineDay = { url: "/media/sunshine-day.jpeg" };
+const classicMemory = { url: `${import.meta.env.BASE_URL}media/classic-memory.jpg` };
+const handsTogether = { url: `${import.meta.env.BASE_URL}media/hands-together.jpeg` };
+const pianoSong = { url: `${import.meta.env.BASE_URL}media/our-forever-piano.mp3` };
+const quietMoment = { url: `${import.meta.env.BASE_URL}media/quiet-moment.jpg` };
+const starlitSelfie = { url: `${import.meta.env.BASE_URL}media/starlit-selfie.jpeg` };
+const sunshineDay = { url: `${import.meta.env.BASE_URL}media/sunshine-day.jpeg` };
 import { clearSong, loadSong, saveSong } from "@/lib/song-storage";
 
 const gifts = [
