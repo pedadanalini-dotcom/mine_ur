@@ -1,0 +1,2681 @@
+.romance-shell {
+  --romance-ink: oklch(34% 0.06 348);
+  --romance-soft-ink: oklch(49% 0.045 347);
+  --romance-page: oklch(98.8% 0.018 351);
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 10% 12%, var(--romance-lilac), transparent 34%),
+    radial-gradient(ellipse at 90% 82%, var(--romance-rose), transparent 34%),
+    linear-gradient(
+      145deg,
+      oklch(99.3% 0.012 351),
+      oklch(97.8% 0.028 346) 52%,
+      oklch(98.1% 0.025 308)
+    );
+  flex-direction: column;
+  min-height: 100svh;
+  padding: clamp(20px, 3.6vw, 48px) clamp(18px, 4vw, 58px) 28px;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .romance-shell {
+    background:
+      radial-gradient(
+        ellipse at 10% 12%,
+        color-mix(in oklab, var(--romance-lilac) 22%, transparent),
+        transparent 34%
+      ),
+      radial-gradient(
+        ellipse at 90% 82%,
+        color-mix(in oklab, var(--romance-rose) 18%, transparent),
+        transparent 34%
+      ),
+      linear-gradient(
+        145deg,
+        oklch(99.3% 0.012 351),
+        oklch(97.8% 0.028 346) 52%,
+        oklch(98.1% 0.025 308)
+      );
+  }
+}
+.romance-shell {
+  color: var(--romance-ink);
+}
+.romance-shell--gift {
+  background:
+    radial-gradient(ellipse at 49% 42%, var(--romance-rose), transparent 30%),
+    radial-gradient(ellipse at 50% 91%, var(--romance-lilac), transparent 37%),
+    linear-gradient(
+      150deg,
+      oklch(99.4% 0.012 351),
+      oklch(98% 0.027 351) 52%,
+      oklch(97.3% 0.025 305)
+    );
+  padding: 18px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .romance-shell--gift {
+    background:
+      radial-gradient(
+        ellipse at 49% 42%,
+        color-mix(in oklab, var(--romance-rose) 17%, transparent),
+        transparent 30%
+      ),
+      radial-gradient(
+        ellipse at 50% 91%,
+        color-mix(in oklab, var(--romance-lilac) 19%, transparent),
+        transparent 37%
+      ),
+      linear-gradient(
+        150deg,
+        oklch(99.4% 0.012 351),
+        oklch(98% 0.027 351) 52%,
+        oklch(97.3% 0.025 305)
+      );
+  }
+}
+.romance-shell--memories {
+  background:
+    radial-gradient(ellipse at 15% 16%, var(--romance-peach), transparent 31%),
+    radial-gradient(ellipse at 87% 72%, var(--romance-lilac), transparent 36%),
+    linear-gradient(
+      150deg,
+      oklch(99.3% 0.013 350),
+      oklch(97.9% 0.026 348) 55%,
+      oklch(97.3% 0.03 304)
+    );
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .romance-shell--memories {
+    background:
+      radial-gradient(
+        ellipse at 15% 16%,
+        color-mix(in oklab, var(--romance-peach) 20%, transparent),
+        transparent 31%
+      ),
+      radial-gradient(
+        ellipse at 87% 72%,
+        color-mix(in oklab, var(--romance-lilac) 20%, transparent),
+        transparent 36%
+      ),
+      linear-gradient(
+        150deg,
+        oklch(99.3% 0.013 350),
+        oklch(97.9% 0.026 348) 55%,
+        oklch(97.3% 0.03 304)
+      );
+  }
+}
+.romance-shell--question {
+  background:
+    radial-gradient(ellipse at 81% 24%, var(--romance-lilac), transparent 39%),
+    radial-gradient(ellipse at 16% 83%, var(--romance-rose), transparent 42%),
+    linear-gradient(
+      133deg,
+      oklch(99% 0.018 354) 2%,
+      oklch(95.7% 0.036 325) 49%,
+      oklch(97.8% 0.032 350) 100%
+    );
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .romance-shell--question {
+    background:
+      radial-gradient(
+        ellipse at 81% 24%,
+        color-mix(in oklab, var(--romance-lilac) 36%, transparent),
+        transparent 39%
+      ),
+      radial-gradient(
+        ellipse at 16% 83%,
+        color-mix(in oklab, var(--romance-rose) 29%, transparent),
+        transparent 42%
+      ),
+      linear-gradient(
+        133deg,
+        oklch(99% 0.018 354) 2%,
+        oklch(95.7% 0.036 325) 49%,
+        oklch(97.8% 0.032 350) 100%
+      );
+  }
+}
+.floating-hearts {
+  z-index: -1;
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.ambient-glow {
+  aspect-ratio: 1;
+  opacity: 0.42;
+  filter: blur(82px);
+  border-radius: 50%;
+  width: min(38vw, 440px);
+  position: absolute;
+}
+.ambient-glow--one {
+  background: var(--romance-rose);
+  top: 10%;
+  left: -9%;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .ambient-glow--one {
+    background: color-mix(in oklab, var(--romance-rose) 34%, transparent);
+  }
+}
+.ambient-glow--two {
+  background: var(--romance-lilac);
+  bottom: 3%;
+  right: -9%;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .ambient-glow--two {
+    background: color-mix(in oklab, var(--romance-lilac) 37%, transparent);
+  }
+}
+.floating-heart {
+  color: var(--romance-berry);
+  position: absolute;
+  bottom: -34px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .floating-heart {
+    color: color-mix(in oklab, var(--romance-berry) 45%, transparent);
+  }
+}
+.floating-heart {
+  opacity: 0;
+  filter: drop-shadow(0 3px 8px var(--romance-rose));
+  animation-name: heart-drift;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .floating-heart {
+    filter: drop-shadow(
+      0 3px 8px color-mix(in oklab, var(--romance-rose) 24%, transparent)
+    );
+  }
+}
+.ambient-sparkle {
+  color: var(--romance-honey);
+  position: absolute;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .ambient-sparkle {
+    color: color-mix(in oklab, var(--romance-honey) 75%, var(--romance-rose));
+  }
+}
+.ambient-sparkle {
+  animation: 3.6s ease-in-out infinite sparkle-breathe;
+}
+.ambient-sparkle--one {
+  font-size: 19px;
+  top: 14%;
+  left: 18%;
+}
+.ambient-sparkle--two {
+  font-size: 16px;
+  animation-delay: -1.3s;
+  top: 26%;
+  right: 13%;
+}
+.ambient-sparkle--three {
+  font-size: 14px;
+  animation-delay: -2.1s;
+  bottom: 12%;
+  right: 25%;
+}
+.romance-page {
+  z-index: 1;
+  flex-direction: column;
+  flex: 1;
+  animation: 0.78s cubic-bezier(0.2, 0.76, 0.25, 1) both page-arrive;
+  display: flex;
+  position: relative;
+}
+.gift-opening {
+  flex-direction: column;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  padding-top: 20px;
+  display: flex;
+}
+.gift-box-button {
+  cursor: pointer;
+  background: 0 0;
+  border: 0;
+  width: min(300px, 78vw);
+  height: 282px;
+  transition:
+    filter 0.24s,
+    transform 0.26s;
+  position: relative;
+}
+.gift-box-button:hover {
+  filter: drop-shadow(0 20px 30px var(--romance-berry));
+  transform: translateY(-5px);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .gift-box-button:hover {
+    filter: drop-shadow(
+      0 20px 30px color-mix(in oklab, var(--romance-berry) 14%, transparent)
+    );
+  }
+}
+.gift-box-button:focus-visible {
+  border-radius: 32px;
+}
+.gift-halo {
+  background: radial-gradient(ellipse, var(--romance-rose), transparent 69%);
+  border-radius: 50%;
+  position: absolute;
+  inset: 27px 14px 28px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .gift-halo {
+    background: radial-gradient(
+      ellipse,
+      color-mix(in oklab, var(--romance-rose) 22%, transparent),
+      transparent 69%
+    );
+  }
+}
+.gift-halo {
+  filter: blur(13px);
+  animation: 4.8s ease-in-out infinite halo-breathe;
+}
+.gift-box-base {
+  z-index: 2;
+  border: 1px solid var(--romance-berry);
+  width: 174px;
+  height: 128px;
+  position: absolute;
+  bottom: 34px;
+  left: 50%;
+  overflow: hidden;
+  transform: translate(-50%);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .gift-box-base {
+    border: 1px solid color-mix(in oklab, var(--romance-berry) 12%, white);
+  }
+}
+.gift-box-base {
+  box-shadow:
+    inset 12px 0 26px oklab(100% 0 5.96046e-8/0.22),
+    0 18px 30px var(--romance-berry);
+  background: linear-gradient(
+    135deg,
+    oklch(88% 0.07 3),
+    oklch(80% 0.105 355) 59%,
+    oklch(73% 0.125 355)
+  );
+  border-radius: 9px 9px 18px 18px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .gift-box-base {
+    box-shadow:
+      inset 12px 0 26px oklab(100% 0 5.96046e-8/0.22),
+      0 18px 30px color-mix(in oklab, var(--romance-berry) 18%, transparent);
+  }
+}
+.gift-box-base {
+  transition: transform 0.65s cubic-bezier(0.18, 0.84, 0.25, 1);
+}
+.gift-ribbon-base {
+  width: 25px;
+  box-shadow: 0 0 16px var(--romance-honey);
+  background: linear-gradient(
+    90deg,
+    oklch(79% 0.11 78),
+    oklch(89% 0.095 82),
+    oklch(79% 0.11 78)
+  );
+  position: absolute;
+  inset: 0 auto 0 50%;
+  transform: translate(-50%);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .gift-ribbon-base {
+    box-shadow: 0 0 16px
+      color-mix(in oklab, var(--romance-honey) 34%, transparent);
+  }
+}
+.gift-heart {
+  z-index: 1;
+  color: oklch(98% 0.01 355);
+  filter: drop-shadow(0 2px 6px var(--romance-berry));
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  transform: translate(-50%);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .gift-heart {
+    filter: drop-shadow(
+      0 2px 6px color-mix(in oklab, var(--romance-berry) 25%, transparent)
+    );
+  }
+}
+.gift-box-shine {
+  filter: blur(1px);
+  background: oklab(100% 0 5.96046e-8/0.32);
+  width: 3px;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 14px;
+}
+.gift-box-lid {
+  z-index: 3;
+  border: 1px solid var(--romance-berry);
+  width: 198px;
+  height: 42px;
+  position: absolute;
+  bottom: 149px;
+  left: 50%;
+  transform: translate(-50%);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .gift-box-lid {
+    border: 1px solid color-mix(in oklab, var(--romance-berry) 12%, white);
+  }
+}
+.gift-box-lid {
+  box-shadow:
+    0 9px 17px var(--romance-berry),
+    inset 0 1px 5px #ffffff73;
+  background: linear-gradient(160deg, oklch(94% 0.052 5), oklch(84% 0.085 357));
+  border-radius: 11px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .gift-box-lid {
+    box-shadow:
+      0 9px 17px color-mix(in oklab, var(--romance-berry) 13%, transparent),
+      inset 0 1px 5px oklab(100% 0 5.96046e-8/0.45);
+  }
+}
+.gift-box-lid {
+  transform-origin: 50% 100%;
+  transition:
+    transform 0.75s cubic-bezier(0.2, 0.76, 0.25, 1),
+    opacity 0.38s;
+}
+.gift-ribbon-lid {
+  background: linear-gradient(
+    90deg,
+    oklch(79% 0.11 78),
+    oklch(90% 0.095 82),
+    oklch(79% 0.11 78)
+  );
+  width: 25px;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translate(-50%);
+}
+.gift-bow {
+  width: 36px;
+  height: 25px;
+  box-shadow: 0 3px 9px var(--romance-honey);
+  background: linear-gradient(140deg, oklch(91% 0.09 82), oklch(77% 0.105 74));
+  border: 2px solid oklch(78% 0.115 78);
+  border-radius: 70% 70% 20%;
+  position: absolute;
+  top: -25px;
+  left: 50%;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .gift-bow {
+    box-shadow: 0 3px 9px
+      color-mix(in oklab, var(--romance-honey) 33%, transparent);
+  }
+}
+.gift-bow--left {
+  transform: translate(-93%) rotate(-24deg);
+}
+.gift-bow--right {
+  transform: translate(-7%) scaleX(-1) rotate(-24deg);
+}
+.gift-bow-knot {
+  background: oklch(91% 0.09 81);
+  border: 1px solid oklch(74% 0.1 73);
+  border-radius: 50%;
+  width: 14px;
+  height: 14px;
+  position: absolute;
+  top: -16px;
+  left: 50%;
+  transform: translate(-50%);
+}
+.gift-shadow {
+  background: var(--romance-plum);
+  border-radius: 50%;
+  height: 22px;
+  position: absolute;
+  bottom: 15px;
+  left: 28px;
+  right: 28px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .gift-shadow {
+    background: color-mix(in oklab, var(--romance-plum) 20%, transparent);
+  }
+}
+.gift-shadow {
+  filter: blur(12px);
+  transition:
+    transform 0.6s,
+    opacity 0.45s;
+}
+.gift-sparkle {
+  color: var(--romance-honey);
+  position: absolute;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .gift-sparkle {
+    color: color-mix(in oklab, var(--romance-honey) 72%, var(--romance-rose));
+  }
+}
+.gift-sparkle {
+  filter: drop-shadow(0 0 9px var(--romance-honey));
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .gift-sparkle {
+    filter: drop-shadow(
+      0 0 9px color-mix(in oklab, var(--romance-honey) 40%, transparent)
+    );
+  }
+}
+.gift-sparkle {
+  animation: 3.4s ease-in-out infinite sparkle-breathe;
+}
+.gift-sparkle--one {
+  top: 47px;
+  left: 27px;
+}
+.gift-sparkle--two {
+  animation-delay: -1.2s;
+  top: 102px;
+  right: 21px;
+}
+.gift-sparkle--three {
+  animation-delay: -2.2s;
+  bottom: 67px;
+  right: 32px;
+}
+.gift-box-button--opening .gift-box-lid {
+  opacity: 0.94;
+  transform: translate(-45%, -80px) rotate(-22deg);
+}
+.gift-box-button--opening .gift-box-base {
+  transform: translate(-50%, 8px) scale(0.97);
+}
+.gift-box-button--opening .gift-shadow {
+  opacity: 0.53;
+  transform: scale(1.22);
+}
+.gift-invitation {
+  color: var(--romance-berry);
+  text-align: center;
+  text-wrap: balance;
+  margin: 1px 0 0;
+  font-family:
+    Cormorant Garamond,
+    Georgia,
+    serif;
+  font-size: clamp(21px, 2.6vw, 28px);
+  font-weight: 500;
+}
+.gift-dedication {
+  color: var(--romance-soft-ink);
+  margin-top: 9px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .gift-dedication {
+    color: color-mix(in oklab, var(--romance-soft-ink) 75%, transparent);
+  }
+}
+.gift-dedication {
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  font-size: 10px;
+}
+.story-page {
+  width: min(100%, 1160px);
+  min-height: min(100%, 720px);
+  margin: auto;
+}
+.story-progress {
+  color: var(--romance-soft-ink);
+  align-items: center;
+  gap: 8px;
+  display: flex;
+  position: absolute;
+  top: 3px;
+  left: 50%;
+  transform: translate(-50%);
+}
+.story-progress-dot {
+  border: 1px solid var(--romance-plum);
+  width: 6px;
+  height: 6px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .story-progress-dot {
+    border: 1px solid color-mix(in oklab, var(--romance-plum) 50%, transparent);
+  }
+}
+.story-progress-dot {
+  border-radius: 50%;
+  transition:
+    transform 0.26s,
+    background 0.26s,
+    box-shadow 0.26s;
+}
+.story-progress-dot--active {
+  border-color: var(--romance-berry);
+  background: var(--romance-rose);
+  box-shadow: 0 0 12px var(--romance-rose);
+  transform: scale(1.36);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .story-progress-dot--active {
+    box-shadow: 0 0 12px
+      color-mix(in oklab, var(--romance-rose) 44%, transparent);
+  }
+}
+.story-progress-copy {
+  letter-spacing: 0.1em;
+  margin-left: 4px;
+  font-size: 10px;
+}
+.story-progress-copy span {
+  opacity: 0.55;
+  margin: 0 2px;
+}
+.section-kicker {
+  color: var(--romance-plum);
+  letter-spacing: 0.22em;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.5;
+  display: block;
+}
+.story-title {
+  color: var(--romance-berry);
+  letter-spacing: -0.035em;
+  text-align: center;
+  text-wrap: balance;
+  margin: 9px 0 0;
+  font-family:
+    Cormorant Garamond,
+    Georgia,
+    serif;
+  font-size: clamp(36px, 5vw, 54px);
+  font-weight: 500;
+  line-height: 1.03;
+}
+.section-subtitle {
+  color: var(--romance-soft-ink);
+  text-align: center;
+  margin: 9px 0 0;
+  font-family:
+    Cormorant Garamond,
+    Georgia,
+    serif;
+  font-size: clamp(17px, 2vw, 21px);
+  font-style: italic;
+}
+.letter-layout,
+.memories-layout {
+  flex-direction: column;
+  align-items: center;
+  width: min(100%, 880px);
+  margin: 24px auto 0;
+  padding: 28px 0 22px;
+  display: flex;
+}
+.letter-card {
+  border: 1px solid var(--romance-rose);
+  width: min(100%, 790px);
+  margin-top: 24px;
+  padding: clamp(24px, 4vw, 42px) clamp(24px, 5vw, 60px);
+  position: relative;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .letter-card {
+    border: 1px solid color-mix(in oklab, var(--romance-rose) 22%, white);
+  }
+}
+.letter-card {
+  background:
+    radial-gradient(ellipse at 94% 7%, var(--romance-lilac), transparent 29%),
+    linear-gradient(140deg, white, oklch(99.8% 0.008 47) 54%, white);
+  border-radius: 8px 8px 24px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .letter-card {
+    background:
+      radial-gradient(
+        ellipse at 94% 7%,
+        color-mix(in oklab, var(--romance-lilac) 14%, transparent),
+        transparent 29%
+      ),
+      linear-gradient(
+        140deg,
+        color-mix(in oklab, white 94%, var(--romance-rose)),
+        oklch(99.8% 0.008 47) 54%,
+        color-mix(in oklab, white 95%, var(--romance-lilac))
+      );
+  }
+}
+.letter-card {
+  box-shadow:
+    0 22px 70px var(--romance-plum),
+    0 3px 13px var(--romance-berry),
+    inset 0 0 46px #ffffffa1;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .letter-card {
+    box-shadow:
+      0 22px 70px color-mix(in oklab, var(--romance-plum) 10%, transparent),
+      0 3px 13px color-mix(in oklab, var(--romance-berry) 7%, transparent),
+      inset 0 0 46px oklab(100% 0 5.96046e-8/0.63);
+  }
+}
+.letter-card {
+  animation: 0.95s cubic-bezier(0.18, 0.72, 0.2, 1) 0.13s both letter-in;
+}
+.letter-card:before {
+  border: 1px solid var(--romance-rose);
+  position: absolute;
+  inset: 10px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .letter-card:before {
+    border: 1px solid color-mix(in oklab, var(--romance-rose) 12%, transparent);
+  }
+}
+.letter-card:before {
+  content: "";
+  pointer-events: none;
+  border-radius: 4px 4px 17px;
+}
+.letter-card p {
+  color: var(--romance-ink);
+  margin: 0 0 15px;
+  position: relative;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .letter-card p {
+    color: color-mix(in oklab, var(--romance-ink) 93%, var(--romance-plum));
+  }
+}
+.letter-card p {
+  font-size: clamp(14px, 1.33vw, 16px);
+  line-height: 1.78;
+  animation: 0.9s both letter-line-in;
+}
+.letter-card p:nth-of-type(2) {
+  animation-delay: 0.14s;
+}
+.letter-card p:nth-of-type(3) {
+  animation-delay: 0.23s;
+}
+.letter-card p:nth-of-type(4) {
+  animation-delay: 0.33s;
+}
+.letter-card p:nth-of-type(5) {
+  animation-delay: 0.43s;
+}
+.letter-card p:nth-of-type(6) {
+  animation-delay: 0.52s;
+}
+.letter-card .letter-greeting {
+  color: var(--romance-berry);
+  margin-bottom: 12px;
+  font-family:
+    Cormorant Garamond,
+    Georgia,
+    serif;
+  font-size: 23px;
+  font-weight: 600;
+}
+.letter-card .letter-last-line {
+  margin-bottom: 0;
+}
+.letter-card .letter-signature {
+  color: var(--romance-berry);
+  text-align: right;
+  margin: -1px 0 0 auto;
+  font-family:
+    Caveat,
+    Segoe Script,
+    cursive;
+  font-size: clamp(28px, 4vw, 38px);
+  line-height: 1.1;
+}
+.letter-corner {
+  color: var(--romance-honey);
+  position: absolute;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .letter-corner {
+    color: color-mix(in oklab, var(--romance-honey) 68%, var(--romance-rose));
+  }
+}
+.letter-corner {
+  font-size: 21px;
+}
+.letter-corner--top {
+  top: 24px;
+  right: 26px;
+}
+.letter-corner--bottom {
+  color: var(--romance-rose);
+  bottom: 19px;
+  left: 27px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .letter-corner--bottom {
+    color: color-mix(in oklab, var(--romance-rose) 56%, var(--romance-lilac));
+  }
+}
+.story-footer {
+  justify-content: center;
+  width: 100%;
+  margin-top: 15px;
+  display: flex;
+}
+.page-flip-button {
+  min-width: 104px;
+  color: var(--romance-berry);
+  cursor: pointer;
+  background: 0 0;
+  border: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  display: inline-flex;
+}
+.page-flip-heart {
+  place-items: center;
+  width: 49px;
+  height: 45px;
+  transition:
+    transform 0.24s,
+    filter 0.24s;
+  display: grid;
+  position: relative;
+}
+.page-flip-heart > svg:first-child {
+  width: 43px;
+  height: 43px;
+  fill: var(--romance-rose);
+  position: absolute;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .page-flip-heart > svg:first-child {
+    fill: color-mix(in oklab, var(--romance-rose) 30%, transparent);
+  }
+}
+.page-flip-heart > svg:last-child {
+  margin: 0 0 1px 2px;
+  position: relative;
+}
+.page-flip-button:hover .page-flip-heart {
+  filter: drop-shadow(0 5px 8px var(--romance-rose));
+  transform: translate(3px) rotate(-5deg) scale(1.08);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .page-flip-button:hover .page-flip-heart {
+    filter: drop-shadow(
+      0 5px 8px color-mix(in oklab, var(--romance-rose) 28%, transparent)
+    );
+  }
+}
+.page-flip-label {
+  letter-spacing: 0.08em;
+  font-size: 10px;
+  font-weight: 600;
+}
+.visually-hidden-input {
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  position: absolute;
+  overflow: hidden;
+}
+.memory-gifts-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(12px, 2.3vw, 24px);
+  width: min(100%, 820px);
+  margin-top: 31px;
+  display: grid;
+}
+.memory-gift-tile {
+  border: 1px solid var(--gift-tone);
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-width: 0;
+  min-height: 229px;
+  padding: 16px 8px 18px;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-gift-tile {
+    border: 1px solid color-mix(in oklab, var(--gift-tone) 23%, white);
+  }
+}
+.memory-gift-tile {
+  background: linear-gradient(158deg, #fff, #fff);
+  border-radius: 48% 48% 25px 25px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-gift-tile {
+    background: linear-gradient(
+      158deg,
+      color-mix(in oklab, white 90%, var(--gift-wash)),
+      color-mix(in oklab, white 74%, var(--gift-wash))
+    );
+  }
+}
+.memory-gift-tile {
+  box-shadow:
+    0 13px 36px var(--gift-tone),
+    inset 0 0 26px #ffffffa6;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-gift-tile {
+    box-shadow:
+      0 13px 36px color-mix(in oklab, var(--gift-tone) 10%, transparent),
+      inset 0 0 26px oklab(100% 0 5.96046e-8/0.65);
+  }
+}
+.memory-gift-tile {
+  cursor: pointer;
+  transition:
+    transform 0.25s,
+    box-shadow 0.25s,
+    border-color 0.25s;
+}
+.memory-gift-tile:before {
+  border: 1px solid var(--gift-tone);
+  position: absolute;
+  inset: 9px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-gift-tile:before {
+    border: 1px solid color-mix(in oklab, var(--gift-tone) 14%, transparent);
+  }
+}
+.memory-gift-tile:before {
+  content: "";
+  pointer-events: none;
+  border-radius: 48% 48% 20px 20px;
+}
+.memory-gift-tile:hover {
+  border-color: var(--gift-tone);
+  transform: translateY(-6px) rotate(-1deg);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-gift-tile:hover {
+    border-color: color-mix(in oklab, var(--gift-tone) 48%, white);
+  }
+}
+.memory-gift-tile:hover {
+  box-shadow:
+    0 21px 42px var(--gift-tone),
+    inset 0 0 28px #ffffff9e;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-gift-tile:hover {
+    box-shadow:
+      0 21px 42px color-mix(in oklab, var(--gift-tone) 18%, transparent),
+      inset 0 0 28px oklab(100% 0 5.96046e-8/0.62);
+  }
+}
+.memory-heart-wrap {
+  width: 103px;
+  height: 99px;
+  color: var(--gift-tone);
+  filter: drop-shadow(0 7px 10px var(--gift-tone));
+  flex: none;
+  place-items: center;
+  display: grid;
+  position: relative;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-heart-wrap {
+    filter: drop-shadow(
+      0 7px 10px color-mix(in oklab, var(--gift-tone) 23%, transparent)
+    );
+  }
+}
+.memory-heart-wrap {
+  transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.3, 1);
+}
+.memory-gift-tile:hover .memory-heart-wrap {
+  transform: translateY(-3px) scale(1.07) rotate(2deg);
+}
+.memory-heart-shape {
+  width: 85px;
+  height: 85px;
+  color: var(--gift-tone);
+  stroke: var(--gift-tone);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-heart-shape {
+    stroke: color-mix(in oklab, var(--gift-tone) 82%, white);
+  }
+}
+.memory-heart-ribbon {
+  z-index: 1;
+  border: 1px solid #fff;
+  position: absolute;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-heart-ribbon {
+    border: 1px solid color-mix(in oklab, white 47%, var(--gift-tone));
+  }
+}
+.memory-heart-ribbon {
+  background: #fff;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-heart-ribbon {
+    background: color-mix(in oklab, white 43%, var(--gift-tone));
+  }
+}
+.memory-heart-ribbon {
+  box-shadow: 0 2px 5px var(--gift-tone);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-heart-ribbon {
+    box-shadow: 0 2px 5px color-mix(in oklab, var(--gift-tone) 21%, transparent);
+  }
+}
+.memory-heart-ribbon--vertical {
+  border-radius: 7px;
+  width: 10px;
+  height: 53px;
+}
+.memory-heart-ribbon--horizontal {
+  border-radius: 7px;
+  width: 47px;
+  height: 9px;
+}
+.memory-heart-knot {
+  z-index: 2;
+  border: 1px solid #fff;
+  width: 12px;
+  height: 12px;
+  position: absolute;
+  top: 46%;
+  left: 49%;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-heart-knot {
+    border: 1px solid color-mix(in oklab, white 42%, var(--gift-tone));
+  }
+}
+.memory-heart-knot {
+  background: #fff;
+  border-radius: 3px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-heart-knot {
+    background: color-mix(in oklab, white 35%, var(--gift-tone));
+  }
+}
+.memory-heart-sparkle {
+  color: var(--romance-honey);
+  position: absolute;
+  top: 11px;
+  right: 8px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-heart-sparkle {
+    color: color-mix(in oklab, var(--romance-honey) 79%, var(--gift-tone));
+  }
+}
+.memory-gift-title {
+  color: var(--romance-berry);
+  text-align: center;
+  text-wrap: balance;
+  margin-top: 1px;
+  font-family:
+    Cormorant Garamond,
+    Georgia,
+    serif;
+  font-size: clamp(20px, 2.4vw, 25px);
+  font-weight: 600;
+  line-height: 1.15;
+  position: relative;
+}
+.memory-gift-caption {
+  color: var(--romance-soft-ink);
+  text-align: center;
+  margin-top: 5px;
+  font-size: 10px;
+  position: relative;
+}
+.memory-gift-count {
+  color: var(--gift-tone);
+  margin-top: 10px;
+  position: relative;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-gift-count {
+    color: color-mix(in oklab, var(--gift-tone) 80%, var(--romance-ink));
+  }
+}
+.memory-gift-count {
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 9px;
+  font-weight: 700;
+}
+.memories-tip {
+  color: var(--romance-soft-ink);
+  align-items: center;
+  gap: 8px;
+  margin-top: 22px;
+  font-size: 11px;
+  display: flex;
+}
+.memories-tip svg {
+  color: var(--romance-berry);
+}
+.story-footer--memories {
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  margin-top: 9px;
+  display: grid;
+}
+.quiet-back-button,
+.question-back-button {
+  width: fit-content;
+  color: var(--romance-soft-ink);
+  cursor: pointer;
+  background: 0 0;
+  border: 0;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  transition:
+    color 0.2s,
+    transform 0.2s;
+  display: inline-flex;
+}
+.quiet-back-button:hover,
+.question-back-button:hover {
+  color: var(--romance-berry);
+  transform: translate(-2px);
+}
+.footer-spacer {
+  justify-self: end;
+}
+.question-page {
+  justify-content: center;
+  align-items: center;
+  padding: 56px 10px 24px;
+  position: relative;
+}
+.question-back-button {
+  position: absolute;
+  top: 7px;
+  left: 4px;
+}
+.proposal-layout {
+  grid-template-columns: minmax(0, 1.1fr) minmax(230px, 0.72fr);
+  align-items: center;
+  gap: clamp(28px, 6vw, 76px);
+  width: min(100%, 1060px);
+  margin: auto;
+  display: grid;
+}
+.proposal-copy {
+  flex-direction: column;
+  align-items: flex-start;
+  display: flex;
+}
+.proposal-copy .section-kicker {
+  text-align: left;
+}
+.proposal-heart-mark {
+  width: 74px;
+  height: 68px;
+  color: var(--romance-rose);
+  filter: drop-shadow(0 6px 12px var(--romance-berry));
+  place-items: center;
+  margin-top: 23px;
+  display: grid;
+  position: relative;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .proposal-heart-mark {
+    filter: drop-shadow(
+      0 6px 12px color-mix(in oklab, var(--romance-berry) 21%, transparent)
+    );
+  }
+}
+.proposal-heart-mark {
+  animation: 3s ease-in-out infinite heart-pulse;
+}
+.proposal-heart-mark span {
+  color: oklch(99% 0.014 351);
+  font-family: Caveat, cursive;
+  font-size: 14px;
+  font-weight: 600;
+  position: absolute;
+  top: 26px;
+}
+.proposal-question {
+  max-width: 635px;
+  color: var(--romance-berry);
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+  margin: 14px 0 0;
+  font-family:
+    Cormorant Garamond,
+    Georgia,
+    serif;
+  font-size: clamp(45px, 6vw, 76px);
+  font-weight: 500;
+  line-height: 0.97;
+}
+.proposal-question span {
+  color: var(--romance-rose);
+  vertical-align: 0.09em;
+  font-size: 0.64em;
+  display: inline-block;
+}
+.proposal-whisper {
+  max-width: 410px;
+  color: var(--romance-soft-ink);
+  margin: 17px 0 0;
+  font-family:
+    Cormorant Garamond,
+    Georgia,
+    serif;
+  font-size: 20px;
+  font-style: italic;
+  line-height: 1.45;
+}
+.proposal-actions {
+  flex-wrap: wrap;
+  gap: 11px;
+  margin-top: 25px;
+  display: flex;
+}
+.answer-button {
+  cursor: pointer;
+  border: 1px solid #0000;
+  border-radius: 999px;
+  min-height: 48px;
+  padding: 0 21px;
+  font-family:
+    DM Sans,
+    sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  transition:
+    transform 0.22s,
+    box-shadow 0.22s,
+    background 0.22s;
+}
+.answer-button:hover {
+  transform: translateY(-2px);
+}
+.answer-button--yes {
+  border-color: var(--romance-berry);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .answer-button--yes {
+    border-color: color-mix(in oklab, var(--romance-berry) 35%, transparent);
+  }
+}
+.answer-button--yes {
+  box-shadow:
+    0 11px 26px var(--romance-berry),
+    inset 0 1px 0 #ffffff59;
+  background: linear-gradient(135deg, oklch(65% 0.17 357), oklch(57% 0.17 346));
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .answer-button--yes {
+    box-shadow:
+      0 11px 26px color-mix(in oklab, var(--romance-berry) 22%, transparent),
+      inset 0 1px 0 oklab(100% 0 5.96046e-8/0.35);
+  }
+}
+.answer-button--yes {
+  color: oklch(99.5% 0.008 351);
+}
+.answer-button--yes:hover {
+  box-shadow:
+    0 15px 32px var(--romance-berry),
+    inset 0 1px 0 #ffffff59;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .answer-button--yes:hover {
+    box-shadow:
+      0 15px 32px color-mix(in oklab, var(--romance-berry) 29%, transparent),
+      inset 0 1px 0 oklab(100% 0 5.96046e-8/0.35);
+  }
+}
+.answer-button--surprise {
+  border-color: var(--romance-plum);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .answer-button--surprise {
+    border-color: color-mix(in oklab, var(--romance-plum) 28%, white);
+  }
+}
+.answer-button--surprise {
+  background: #fff;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .answer-button--surprise {
+    background: color-mix(in oklab, white 65%, var(--romance-lilac));
+  }
+}
+.answer-button--surprise {
+  color: var(--romance-plum);
+  box-shadow: 0 7px 17px var(--romance-plum);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .answer-button--surprise {
+    box-shadow: 0 7px 17px
+      color-mix(in oklab, var(--romance-plum) 9%, transparent);
+  }
+}
+.answer-button--surprise:hover {
+  background: #fff;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .answer-button--surprise:hover {
+    background: color-mix(in oklab, white 46%, var(--romance-lilac));
+  }
+}
+.proposal-note {
+  color: var(--romance-soft-ink);
+  margin: 15px 0 0;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .proposal-note {
+    color: color-mix(in oklab, var(--romance-soft-ink) 75%, transparent);
+  }
+}
+.proposal-note {
+  letter-spacing: 0.02em;
+  font-size: 10px;
+}
+.proposal-photo-wrap {
+  place-items: center;
+  min-height: 385px;
+  display: grid;
+  position: relative;
+}
+.proposal-photo-halo {
+  aspect-ratio: 1;
+  background: var(--romance-lilac);
+  border-radius: 50%;
+  width: min(94%, 365px);
+  position: absolute;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .proposal-photo-halo {
+    background: color-mix(in oklab, var(--romance-lilac) 36%, transparent);
+  }
+}
+.proposal-photo-halo {
+  filter: blur(43px);
+}
+.proposal-photo-card {
+  z-index: 1;
+  border: 1px solid var(--romance-rose);
+  width: min(100%, 330px);
+  margin: 0;
+  padding: 12px 12px 48px;
+  position: relative;
+  transform: rotate(3deg);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .proposal-photo-card {
+    border: 1px solid color-mix(in oklab, var(--romance-rose) 21%, white);
+  }
+}
+.proposal-photo-card {
+  background: #fff;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .proposal-photo-card {
+    background: color-mix(in oklab, white 91%, var(--romance-rose-wash));
+  }
+}
+.proposal-photo-card {
+  box-shadow:
+    0 24px 70px var(--romance-plum),
+    0 3px 12px var(--romance-berry);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .proposal-photo-card {
+    box-shadow:
+      0 24px 70px color-mix(in oklab, var(--romance-plum) 18%, transparent),
+      0 3px 12px color-mix(in oklab, var(--romance-berry) 9%, transparent);
+  }
+}
+.proposal-photo-card {
+  transition: transform 0.38s;
+}
+.proposal-photo-card:hover {
+  transform: rotate(0) translateY(-4px);
+}
+.proposal-photo-card img {
+  object-fit: cover;
+  object-position: center;
+  border-radius: 3px;
+  width: 100%;
+  height: clamp(225px, 30vw, 310px);
+  display: block;
+}
+.proposal-photo-card figcaption {
+  color: var(--romance-berry);
+  text-align: center;
+  font-family:
+    Caveat,
+    Segoe Script,
+    cursive;
+  font-size: 23px;
+  position: absolute;
+  bottom: 13px;
+  left: 0;
+  right: 0;
+}
+.proposal-orbit-heart {
+  z-index: 2;
+  color: var(--romance-rose);
+  position: absolute;
+  top: 13%;
+  right: -5px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .proposal-orbit-heart {
+    color: color-mix(in oklab, var(--romance-rose) 72%, white);
+  }
+}
+.proposal-orbit-heart {
+  font-size: 50px;
+  animation: 4s ease-in-out infinite heart-float;
+}
+.hidden-surprise-card,
+.yes-celebration {
+  text-align: center;
+  flex-direction: column;
+  align-items: center;
+  width: min(100%, 720px);
+  margin: auto;
+  padding: 35px 20px;
+  display: flex;
+  position: relative;
+}
+.surprise-heart-glow,
+.yes-heart {
+  width: 103px;
+  height: 96px;
+  color: var(--romance-rose);
+  filter: drop-shadow(0 9px 21px var(--romance-berry));
+  place-items: center;
+  margin: 17px auto 0;
+  display: grid;
+  position: relative;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .surprise-heart-glow,
+  .yes-heart {
+    filter: drop-shadow(
+      0 9px 21px color-mix(in oklab, var(--romance-berry) 24%, transparent)
+    );
+  }
+}
+.surprise-heart-glow,
+.yes-heart {
+  animation: 2.8s ease-in-out infinite heart-pulse;
+}
+.hidden-surprise-message {
+  max-width: 560px;
+  color: var(--romance-ink);
+  margin: 17px 0 0;
+  font-family:
+    Cormorant Garamond,
+    Georgia,
+    serif;
+  font-size: clamp(21px, 3vw, 29px);
+  line-height: 1.42;
+}
+.hidden-surprise-photo {
+  border: 1px solid var(--romance-rose);
+  width: min(100%, 335px);
+  margin: 19px 0 0;
+  padding: 9px 9px 35px;
+  transform: rotate(-2deg);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .hidden-surprise-photo {
+    border: 1px solid color-mix(in oklab, var(--romance-rose) 25%, white);
+  }
+}
+.hidden-surprise-photo {
+  background: #fff;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .hidden-surprise-photo {
+    background: color-mix(in oklab, white 90%, var(--romance-rose-wash));
+  }
+}
+.hidden-surprise-photo {
+  box-shadow: 0 14px 40px var(--romance-plum);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .hidden-surprise-photo {
+    box-shadow: 0 14px 40px
+      color-mix(in oklab, var(--romance-plum) 13%, transparent);
+  }
+}
+.hidden-surprise-photo img {
+  object-fit: cover;
+  width: 100%;
+  height: 190px;
+  display: block;
+}
+.hidden-surprise-photo figcaption {
+  color: var(--romance-berry);
+  margin-top: 4px;
+  font-family: Caveat, cursive;
+  font-size: 21px;
+}
+.return-question-button,
+.replay-button {
+  border: 1px solid var(--romance-plum);
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  min-height: 43px;
+  margin-top: 22px;
+  padding: 0 18px;
+  display: inline-flex;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .return-question-button,
+  .replay-button {
+    border: 1px solid color-mix(in oklab, var(--romance-plum) 27%, white);
+  }
+}
+.return-question-button,
+.replay-button {
+  background: #fff;
+  border-radius: 999px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .return-question-button,
+  .replay-button {
+    background: color-mix(in oklab, white 75%, var(--romance-lilac));
+  }
+}
+.return-question-button,
+.replay-button {
+  color: var(--romance-plum);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition:
+    transform 0.22s,
+    box-shadow 0.22s;
+}
+.return-question-button:hover,
+.replay-button:hover {
+  box-shadow: 0 9px 20px var(--romance-plum);
+  transform: translateY(-2px);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .return-question-button:hover,
+  .replay-button:hover {
+    box-shadow: 0 9px 20px
+      color-mix(in oklab, var(--romance-plum) 13%, transparent);
+  }
+}
+.yes-celebration {
+  z-index: 1;
+  overflow: visible;
+}
+.yes-heart {
+  width: 116px;
+  height: 108px;
+}
+.yes-heart-sparkle {
+  color: var(--romance-honey);
+  animation: 2.2s ease-in-out infinite sparkle-breathe;
+  position: absolute;
+  top: 7px;
+  right: 3px;
+}
+.yes-title {
+  max-width: 680px;
+  margin-top: 8px;
+}
+.yes-message {
+  max-width: 590px;
+  color: var(--romance-ink);
+  margin: 15px 0 0;
+  font-family:
+    Cormorant Garamond,
+    Georgia,
+    serif;
+  font-size: clamp(21px, 2.7vw, 28px);
+  line-height: 1.48;
+}
+.confetti-layer {
+  z-index: -1;
+  pointer-events: none;
+  position: absolute;
+  inset: -35vh -25vw;
+  overflow: hidden;
+}
+.confetti-symbol {
+  color: var(--romance-rose);
+  position: absolute;
+  top: -42px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .confetti-symbol {
+    color: color-mix(in oklab, var(--romance-rose) 77%, var(--romance-honey));
+  }
+}
+.confetti-symbol {
+  opacity: 0;
+  font-size: 20px;
+  animation: 4.7s ease-in infinite confetti-fall;
+}
+.confetti-symbol:nth-child(3n) {
+  color: var(--romance-lilac);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .confetti-symbol:nth-child(3n) {
+    color: color-mix(in oklab, var(--romance-lilac) 80%, var(--romance-plum));
+  }
+}
+.confetti-symbol:nth-child(3n) {
+  font-size: 15px;
+}
+.confetti-symbol:nth-child(3n + 1) {
+  font-size: 26px;
+}
+.replay-button {
+  border-color: var(--romance-berry);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .replay-button {
+    border-color: color-mix(in oklab, var(--romance-berry) 28%, white);
+  }
+}
+.replay-button {
+  background: #fff;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .replay-button {
+    background: color-mix(in oklab, white 80%, var(--romance-rose-wash));
+  }
+}
+.replay-button {
+  color: var(--romance-berry);
+}
+.music-dock {
+  z-index: 8;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  max-width: min(340px, 100vw - 28px);
+  display: flex;
+  position: fixed;
+  bottom: clamp(14px, 2.4vw, 28px);
+  right: clamp(14px, 3vw, 36px);
+}
+.music-control {
+  border: 1px solid var(--romance-rose);
+  align-items: center;
+  gap: 10px;
+  min-height: 55px;
+  padding: 7px 9px 7px 12px;
+  display: flex;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .music-control {
+    border: 1px solid color-mix(in oklab, var(--romance-rose) 22%, white);
+  }
+}
+.music-control {
+  background: #fff;
+  border-radius: 999px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .music-control {
+    background: color-mix(in oklab, white 84%, var(--romance-rose-wash));
+  }
+}
+.music-control {
+  box-shadow:
+    0 11px 33px var(--romance-plum),
+    inset 0 1px 0 #ffffffa6;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .music-control {
+    box-shadow:
+      0 11px 33px color-mix(in oklab, var(--romance-plum) 14%, transparent),
+      inset 0 1px 0 oklab(100% 0 5.96046e-8/0.65);
+  }
+}
+.music-control {
+  backdrop-filter: blur(14px);
+}
+.music-disc {
+  border: 1px solid var(--romance-rose);
+  flex: none;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  display: grid;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .music-disc {
+    border: 1px solid color-mix(in oklab, var(--romance-rose) 25%, white);
+  }
+}
+.music-disc {
+  background: #fff;
+  border-radius: 50%;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .music-disc {
+    background: color-mix(in oklab, white 70%, var(--romance-lilac-wash));
+  }
+}
+.music-disc {
+  color: var(--romance-plum);
+}
+.music-disc--playing {
+  animation: 3.5s linear infinite music-orbit;
+}
+.music-copy {
+  flex-direction: column;
+  gap: 2px;
+  width: 126px;
+  min-width: 0;
+  display: flex;
+}
+.music-title {
+  color: var(--romance-berry);
+  letter-spacing: 0.04em;
+  font-size: 10px;
+  font-weight: 700;
+}
+.music-track-name {
+  color: var(--romance-soft-ink);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 9px;
+  overflow: hidden;
+}
+.music-toggle,
+.music-upload-button {
+  background: var(--romance-rose);
+  border: 0;
+  border-radius: 50%;
+  flex: none;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  display: grid;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .music-toggle,
+  .music-upload-button {
+    background: color-mix(in oklab, var(--romance-rose) 28%, white);
+  }
+}
+.music-toggle,
+.music-upload-button {
+  color: var(--romance-berry);
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    background 0.2s;
+}
+.music-upload-button {
+  background: var(--romance-lilac);
+  width: 31px;
+  height: 31px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .music-upload-button {
+    background: color-mix(in oklab, var(--romance-lilac) 24%, white);
+  }
+}
+.music-upload-button {
+  color: var(--romance-plum);
+}
+.music-toggle:hover,
+.music-upload-button:hover {
+  background: var(--romance-rose);
+  transform: scale(1.07);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .music-toggle:hover,
+  .music-upload-button:hover {
+    background: color-mix(in oklab, var(--romance-rose) 43%, white);
+  }
+}
+.music-status {
+  border: 1px solid var(--romance-rose);
+  max-width: 300px;
+  margin: 0 7px;
+  padding: 6px 10px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .music-status {
+    border: 1px solid color-mix(in oklab, var(--romance-rose) 20%, white);
+  }
+}
+.music-status {
+  background: #fff;
+  border-radius: 12px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .music-status {
+    background: color-mix(in oklab, white 91%, var(--romance-rose-wash));
+  }
+}
+.music-status {
+  color: var(--romance-berry);
+  box-shadow: 0 5px 15px var(--romance-plum);
+  font-size: 10px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .music-status {
+    box-shadow: 0 5px 15px
+      color-mix(in oklab, var(--romance-plum) 8%, transparent);
+  }
+}
+.restore-song-button {
+  color: var(--romance-plum);
+  text-decoration: underline;
+  -webkit-text-decoration-color: var(--romance-plum);
+  -webkit-text-decoration-color: var(--romance-plum);
+  -webkit-text-decoration-color: var(--romance-plum);
+  -webkit-text-decoration-color: var(--romance-plum);
+  text-decoration-color: var(--romance-plum);
+  background: 0 0;
+  border: 0;
+  margin-right: 12px;
+  padding: 3px 0;
+  font-size: 10px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .restore-song-button {
+    -webkit-text-decoration-color: color-mix(
+      in oklab,
+      var(--romance-plum) 40%,
+      transparent
+    );
+    -webkit-text-decoration-color: color-mix(
+      in oklab,
+      var(--romance-plum) 40%,
+      transparent
+    );
+    -webkit-text-decoration-color: color-mix(
+      in oklab,
+      var(--romance-plum) 40%,
+      transparent
+    );
+    -webkit-text-decoration-color: color-mix(
+      in oklab,
+      var(--romance-plum) 40%,
+      transparent
+    );
+    text-decoration-color: color-mix(
+      in oklab,
+      var(--romance-plum) 40%,
+      transparent
+    );
+  }
+}
+.restore-song-button {
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.memory-dialog {
+  border-color: var(--romance-rose);
+  max-width: min(920px, 100vw - 32px);
+  max-height: min(90svh, 900px);
+  overflow-y: auto;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-dialog {
+    border-color: color-mix(in oklab, var(--romance-rose) 25%, white);
+  }
+}
+.memory-dialog {
+  background:
+    radial-gradient(ellipse at 92% 3%, var(--romance-lilac), transparent 36%),
+    white;
+  border-radius: 25px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-dialog {
+    background:
+      radial-gradient(
+        ellipse at 92% 3%,
+        color-mix(in oklab, var(--romance-lilac) 16%, transparent),
+        transparent 36%
+      ),
+      color-mix(in oklab, white 97%, var(--romance-rose-wash));
+  }
+}
+.memory-dialog {
+  color: var(--romance-ink);
+  box-shadow: 0 24px 90px var(--romance-plum);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-dialog {
+    box-shadow: 0 24px 90px
+      color-mix(in oklab, var(--romance-plum) 21%, transparent);
+  }
+}
+.memory-dialog-header {
+  padding-right: 20px;
+}
+.memory-dialog-kicker {
+  color: var(--romance-plum);
+  letter-spacing: 0.19em;
+  text-transform: uppercase;
+  font-size: 9px;
+  font-weight: 700;
+}
+.memory-dialog-title {
+  color: var(--romance-berry);
+  font-family:
+    Cormorant Garamond,
+    Georgia,
+    serif;
+  font-size: 34px;
+  font-weight: 600;
+}
+.memory-dialog-description {
+  color: var(--romance-soft-ink);
+  font-size: 12px;
+}
+.memory-photo-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+  max-height: min(55svh, 470px);
+  padding: 3px 3px 10px;
+  display: grid;
+  overflow: auto;
+}
+.memory-photo-card {
+  border: 1px solid var(--romance-rose);
+  min-width: 0;
+  margin: 0;
+  padding: 7px 7px 9px;
+  position: relative;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-photo-card {
+    border: 1px solid color-mix(in oklab, var(--romance-rose) 19%, white);
+  }
+}
+.memory-photo-card {
+  background: #fff;
+  border-radius: 13px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-photo-card {
+    background: color-mix(in oklab, white 91%, var(--romance-rose-wash));
+  }
+}
+.memory-photo-card {
+  box-shadow: 0 5px 15px var(--romance-plum);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .memory-photo-card {
+    box-shadow: 0 5px 15px
+      color-mix(in oklab, var(--romance-plum) 7%, transparent);
+  }
+}
+.memory-photo-card img {
+  object-fit: cover;
+  object-position: center;
+  background: var(--romance-lilac-wash);
+  border-radius: 8px;
+  width: 100%;
+  height: clamp(170px, 28vh, 286px);
+  display: block;
+}
+.memory-photo-card figcaption {
+  color: var(--romance-soft-ink);
+  text-align: center;
+  margin-top: 7px;
+  font-family:
+    Cormorant Garamond,
+    Georgia,
+    serif;
+  font-size: 16px;
+  line-height: 1.15;
+}
+.remove-memory-photo {
+  background: #fff;
+  border: 1px solid oklab(100% 0 5.96046e-8/0.67);
+  border-radius: 50%;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  display: grid;
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .remove-memory-photo {
+    background: color-mix(in oklab, white 87%, var(--romance-rose-wash));
+  }
+}
+.remove-memory-photo {
+  color: var(--romance-berry);
+  box-shadow: 0 3px 8px var(--romance-plum);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .remove-memory-photo {
+    box-shadow: 0 3px 8px
+      color-mix(in oklab, var(--romance-plum) 15%, transparent);
+  }
+}
+.remove-memory-photo {
+  cursor: pointer;
+}
+.empty-memories {
+  border: 1px dashed var(--romance-rose);
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  min-height: 175px;
+  padding: 24px;
+  display: flex;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .empty-memories {
+    border: 1px dashed color-mix(in oklab, var(--romance-rose) 38%, white);
+  }
+}
+.empty-memories {
+  background: #fff;
+  border-radius: 17px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .empty-memories {
+    background: color-mix(in oklab, white 70%, var(--romance-rose-wash));
+  }
+}
+.empty-memories {
+  color: var(--romance-berry);
+  text-align: center;
+}
+.empty-memories p {
+  margin: 0;
+  font-family:
+    Cormorant Garamond,
+    Georgia,
+    serif;
+  font-size: 21px;
+}
+.empty-memories span {
+  color: var(--romance-soft-ink);
+  font-size: 11px;
+}
+.memory-dialog-actions {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 11px;
+  margin-top: 5px;
+  display: flex;
+}
+.upload-memory-button {
+  border: 1px solid var(--romance-berry);
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 17px;
+  display: inline-flex;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .upload-memory-button {
+    border: 1px solid color-mix(in oklab, var(--romance-berry) 25%, white);
+  }
+}
+.upload-memory-button {
+  background: linear-gradient(130deg, #fff, #fff);
+  border-radius: 999px;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .upload-memory-button {
+    background: linear-gradient(
+      130deg,
+      color-mix(in oklab, white 73%, var(--romance-rose-wash)),
+      color-mix(in oklab, white 74%, var(--romance-lilac-wash))
+    );
+  }
+}
+.upload-memory-button {
+  color: var(--romance-berry);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+.upload-memory-button:hover {
+  box-shadow: 0 8px 18px var(--romance-plum);
+  transform: translateY(-1px);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .upload-memory-button:hover {
+    box-shadow: 0 8px 18px
+      color-mix(in oklab, var(--romance-plum) 11%, transparent);
+  }
+}
+.memory-storage-note {
+  color: var(--romance-soft-ink);
+  margin: 0;
+  font-size: 10px;
+  line-height: 1.45;
+}
+.page-flip-overlay {
+  z-index: 5;
+  border: 1px solid var(--romance-rose);
+  position: absolute;
+  inset: 0;
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .page-flip-overlay {
+    border: 1px solid color-mix(in oklab, var(--romance-rose) 24%, white);
+  }
+}
+.page-flip-overlay {
+  background:
+    linear-gradient(90deg, transparent 70%, var(--romance-plum)),
+    linear-gradient(
+      135deg,
+      oklch(99.6% 0.01 350),
+      oklch(97.3% 0.028 342) 51%,
+      oklch(98.6% 0.019 305)
+    );
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .page-flip-overlay {
+    background:
+      linear-gradient(
+        90deg,
+        transparent 70%,
+        color-mix(in oklab, var(--romance-plum) 12%, transparent)
+      ),
+      linear-gradient(
+        135deg,
+        oklch(99.6% 0.01 350),
+        oklch(97.3% 0.028 342) 51%,
+        oklch(98.6% 0.019 305)
+      );
+  }
+}
+.page-flip-overlay {
+  box-shadow:
+    inset 0 0 44px oklab(100% 0 5.96046e-8/0.46),
+    0 0 50px var(--romance-plum);
+}
+@supports (color: color-mix(in lab, red, red)) {
+  .page-flip-overlay {
+    box-shadow:
+      inset 0 0 44px oklab(100% 0 5.96046e-8/0.46),
+      0 0 50px color-mix(in oklab, var(--romance-plum) 11%, transparent);
+  }
+}
+.page-flip-overlay {
+  pointer-events: none;
+  transform-style: preserve-3d;
+}
+.page-flip-overlay[data-direction="forward"] {
+  transform-origin: 0;
+  animation: 0.76s cubic-bezier(0.5, 0.03, 0.38, 1) both
+    realistic-page-flip-forward;
+}
+.page-flip-overlay[data-direction="backward"] {
+  transform-origin: 100%;
+  animation: 0.76s cubic-bezier(0.5, 0.03, 0.38, 1) both
+    realistic-page-flip-backward;
+}
+@keyframes heart-drift {
+  0% {
+    opacity: 0;
+    transform: translate(0) rotate(-7deg);
+  }
+  12% {
+    opacity: 0.42;
+  }
+  65% {
+    opacity: 0.27;
+  }
+  to {
+    opacity: 0;
+    transform: translate(29px, -112vh) rotate(15deg);
+  }
+}
+@keyframes sparkle-breathe {
+  0%,
+  to {
+    opacity: 0.45;
+    transform: scale(0.88) rotate(-8deg);
+  }
+  50% {
+    opacity: 0.96;
+    transform: scale(1.12) rotate(9deg);
+  }
+}
+@keyframes halo-breathe {
+  0%,
+  to {
+    opacity: 0.64;
+    transform: scale(0.94);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+@keyframes letter-in {
+  0% {
+    opacity: 0;
+    filter: blur(4px);
+    transform: translateY(20px) rotate(-0.5deg);
+  }
+  to {
+    opacity: 1;
+    filter: blur();
+    transform: translateY(0) rotate(0);
+  }
+}
+@keyframes letter-line-in {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes page-arrive {
+  0% {
+    opacity: 0.34;
+    filter: blur(2px);
+    transform: perspective(1300px) rotateY(-7deg) translate(15px);
+  }
+  to {
+    opacity: 1;
+    filter: blur();
+    transform: perspective(1300px) rotateY(0) translate(0);
+  }
+}
+@keyframes realistic-page-flip-forward {
+  0% {
+    filter: brightness();
+    transform: perspective(1500px) rotateY(0);
+  }
+  42% {
+    filter: brightness(0.89);
+    box-shadow: inset -35px 0 54px
+      color-mix(in oklab, var(--romance-plum) 23%, transparent);
+    transform: perspective(1500px) rotateY(-84deg);
+  }
+  70% {
+    filter: brightness(0.98);
+    transform: perspective(1500px) rotateY(-153deg);
+  }
+  to {
+    opacity: 0;
+    transform: perspective(1500px) rotateY(-178deg);
+  }
+}
+@keyframes realistic-page-flip-backward {
+  0% {
+    filter: brightness();
+    transform: perspective(1500px) rotateY(0);
+  }
+  42% {
+    filter: brightness(0.89);
+    box-shadow: inset 35px 0 54px
+      color-mix(in oklab, var(--romance-plum) 23%, transparent);
+    transform: perspective(1500px) rotateY(84deg);
+  }
+  70% {
+    filter: brightness(0.98);
+    transform: perspective(1500px) rotateY(153deg);
+  }
+  to {
+    opacity: 0;
+    transform: perspective(1500px) rotateY(178deg);
+  }
+}
+@keyframes heart-pulse {
+  0%,
+  to {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.07);
+  }
+}
+@keyframes heart-float {
+  0%,
+  to {
+    transform: translateY(0) rotate(-8deg);
+  }
+  50% {
+    transform: translateY(-9px) rotate(5deg);
+  }
+}
+@keyframes confetti-fall {
+  0% {
+    opacity: 0;
+    transform: translateY(-5vh) rotate(0) scale(0.7);
+  }
+  12% {
+    opacity: 0.86;
+  }
+  88% {
+    opacity: 0.75;
+  }
+  to {
+    opacity: 0;
+    transform: translate(22px, 125vh) rotate(250deg) scale(1.05);
+  }
+}
+@keyframes music-orbit {
+  0% {
+    transform: rotate(0);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (width<=760px) {
+  .romance-shell {
+    padding: 24px 18px 29px;
+  }
+  .romance-shell--gift {
+    padding: 16px;
+  }
+  .story-page {
+    min-height: calc(100svh - 54px);
+  }
+  .letter-layout,
+  .memories-layout {
+    margin-top: 22px;
+    padding-top: 27px;
+  }
+  .memory-gifts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    width: min(100%, 570px);
+    margin-top: 24px;
+  }
+  .memory-gift-tile {
+    min-height: 214px;
+  }
+  .proposal-layout {
+    grid-template-columns: 1fr;
+    gap: 13px;
+    width: min(100%, 610px);
+  }
+  .proposal-copy {
+    text-align: center;
+    align-items: center;
+  }
+  .proposal-copy .section-kicker {
+    text-align: center;
+  }
+  .proposal-heart-mark {
+    margin-top: 14px;
+  }
+  .proposal-question {
+    text-align: center;
+    max-width: 610px;
+    font-size: clamp(43px, 10.1vw, 61px);
+  }
+  .proposal-whisper {
+    margin-top: 12px;
+    font-size: 19px;
+  }
+  .proposal-actions {
+    justify-content: center;
+    margin-top: 18px;
+  }
+  .proposal-note {
+    margin-top: 11px;
+  }
+  .proposal-photo-wrap {
+    min-height: 230px;
+  }
+  .proposal-photo-card {
+    width: min(54vw, 266px);
+    min-width: 212px;
+    padding: 8px 8px 38px;
+  }
+  .proposal-photo-card img {
+    height: clamp(158px, 26vh, 218px);
+  }
+  .proposal-photo-card figcaption {
+    font-size: 20px;
+    bottom: 9px;
+  }
+  .proposal-orbit-heart {
+    font-size: 41px;
+    top: 3%;
+    right: 13%;
+  }
+  .story-footer--memories {
+    margin-top: 8px;
+  }
+  .music-dock {
+    bottom: 12px;
+    right: 12px;
+  }
+}
+@media (width<=500px) {
+  .gift-box-button {
+    width: 270px;
+    height: 254px;
+  }
+  .gift-box-base {
+    width: 159px;
+    height: 119px;
+    bottom: 30px;
+  }
+  .gift-box-lid {
+    width: 182px;
+    bottom: 137px;
+  }
+  .gift-sparkle--one {
+    left: 18px;
+  }
+  .gift-sparkle--two {
+    right: 15px;
+  }
+  .gift-invitation {
+    max-width: 320px;
+    font-size: 23px;
+  }
+  .letter-layout,
+  .memories-layout {
+    padding-bottom: 70px;
+  }
+  .section-kicker {
+    letter-spacing: 0.17em;
+    font-size: 9px;
+  }
+  .story-title {
+    font-size: 41px;
+  }
+  .letter-card {
+    margin-top: 19px;
+    padding: 24px 22px 28px;
+  }
+  .letter-card p {
+    margin-bottom: 13px;
+    font-size: 14px;
+    line-height: 1.68;
+  }
+  .letter-card .letter-greeting {
+    font-size: 22px;
+  }
+  .letter-card .letter-signature {
+    font-size: 31px;
+  }
+  .letter-corner--top {
+    top: 20px;
+    right: 22px;
+  }
+  .memory-gifts-grid {
+    gap: 11px;
+    margin-top: 21px;
+  }
+  .memory-gift-tile {
+    min-height: 192px;
+    padding: 12px 5px 14px;
+  }
+  .memory-heart-wrap {
+    width: 88px;
+    height: 85px;
+  }
+  .memory-heart-shape {
+    width: 76px;
+    height: 76px;
+  }
+  .memory-heart-ribbon--vertical {
+    height: 46px;
+  }
+  .memory-heart-ribbon--horizontal {
+    width: 41px;
+  }
+  .memory-gift-title {
+    font-size: 20px;
+  }
+  .memory-gift-caption {
+    max-width: 140px;
+    font-size: 9px;
+  }
+  .memories-tip {
+    margin-top: 16px;
+    font-size: 10px;
+  }
+  .story-footer--memories {
+    grid-template-columns: auto 1fr auto;
+    margin-top: 6px;
+  }
+  .quiet-back-button {
+    gap: 3px;
+    font-size: 9px;
+  }
+  .page-flip-button {
+    min-width: 88px;
+  }
+  .question-page {
+    min-height: calc(100svh - 54px);
+    padding: 57px 1px 74px;
+  }
+  .proposal-layout {
+    gap: 8px;
+  }
+  .proposal-heart-mark {
+    width: 62px;
+    height: 58px;
+    margin-top: 13px;
+  }
+  .proposal-heart-mark > svg {
+    width: 36px;
+    height: 36px;
+  }
+  .proposal-heart-mark span {
+    font-size: 12px;
+    top: 22px;
+  }
+  .proposal-question {
+    max-width: 380px;
+    margin-top: 7px;
+    font-size: clamp(42px, 12vw, 52px);
+    line-height: 0.99;
+  }
+  .proposal-whisper {
+    max-width: 340px;
+    margin-top: 9px;
+    font-size: 17px;
+  }
+  .proposal-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    width: 100%;
+    margin-top: 14px;
+  }
+  .answer-button {
+    min-height: 46px;
+    font-size: 12px;
+  }
+  .proposal-note {
+    max-width: 300px;
+    font-size: 9px;
+  }
+  .proposal-photo-wrap {
+    min-height: 204px;
+  }
+  .proposal-photo-card {
+    width: min(51vw, 220px);
+    min-width: 190px;
+    padding: 7px 7px 33px;
+  }
+  .proposal-photo-card img {
+    height: clamp(130px, 21vh, 174px);
+  }
+  .proposal-photo-card figcaption {
+    font-size: 17px;
+    bottom: 7px;
+  }
+  .proposal-orbit-heart {
+    font-size: 36px;
+    right: 10%;
+  }
+  .hidden-surprise-card,
+  .yes-celebration {
+    padding: 27px 4px 40px;
+  }
+  .hidden-surprise-card .story-title,
+  .yes-title {
+    font-size: 38px;
+  }
+  .hidden-surprise-message,
+  .yes-message {
+    font-size: 21px;
+  }
+  .music-control {
+    gap: 7px;
+    min-height: 49px;
+    padding: 6px 7px 6px 9px;
+  }
+  .music-disc {
+    width: 28px;
+    height: 28px;
+  }
+  .music-copy {
+    width: 96px;
+  }
+  .music-toggle {
+    width: 31px;
+    height: 31px;
+  }
+  .music-upload-button {
+    width: 28px;
+    height: 28px;
+  }
+  .memory-dialog {
+    border-radius: 21px;
+    max-height: 88svh;
+    padding: 22px 17px 18px;
+  }
+  .memory-dialog-title {
+    font-size: 30px;
+  }
+  .memory-photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    max-height: 48svh;
+  }
+  .memory-photo-card {
+    padding: 5px 5px 8px;
+  }
+  .memory-photo-card img {
+    height: clamp(145px, 24vh, 215px);
+  }
+  .memory-photo-card figcaption {
+    font-size: 14px;
+  }
+  .memory-dialog-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .memory-storage-note {
+    max-width: 300px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  :before,
+  :after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* Memory photos: show each photo whole, at its own shape, with no cropping. */
+.memory-photo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  max-height: none;
+  overflow: visible;
+}
+.memory-photo-card {
+  display: grid;
+  width: fit-content;
+  max-width: 100%;
+}
+.memory-photo-card img {
+  object-fit: contain;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: min(56svh, 480px);
+  margin: 0 auto;
+  background: none;
+}
+.memory-photo-card figcaption {
+  width: 0;
+  min-width: 100%;
+}

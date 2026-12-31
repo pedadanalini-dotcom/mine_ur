@@ -1,0 +1,8 @@
+[
+  {"capability": "code", "source": "published site https://raviteja-heart-unwrapped.lovable.app", "outcome": "four pages rebuilt from the published site", "status": "verified", "next_action": "none"},
+  {"capability": "styles", "source": "published stylesheet", "outcome": "copied into src/romance.css with the palette in src/styles.css", "status": "verified", "next_action": "none"},
+  {"capability": "media", "source": "5 photos and 1 song served by the published site", "outcome": "uploaded as project assets", "status": "verified", "next_action": "none"},
+  {"capability": "records", "source": "none: extra photos and the custom song were kept only in each visitor's browser", "outcome": "custom song kept in the browser; photo adding removed at the owner's request", "status": "accepted", "next_action": "none"},
+  {"capability": "auth", "source": "none", "outcome": "not applicable", "status": "accepted", "next_action": "none"},
+  {"capability": "external providers", "source": "none", "outcome": "not applicable", "status": "accepted", "next_action": "none"}
+]
